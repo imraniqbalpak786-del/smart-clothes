@@ -1,0 +1,6 @@
+{
+  "name": "SMART CLOTHES",
+  "description": "Adaptive Haute Couture & Smart Textiles — Kinetic Atelier storefront with interactive textile lab, motion lookbook, and curated collection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
